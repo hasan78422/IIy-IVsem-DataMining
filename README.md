@@ -1,4 +1,4 @@
-# DATA MINING LAB (241AI003)
+# DATA MINING LAB (241AI394)
 # Aditya University - B.Tech AI & ML 2024
 # =========================================
 
